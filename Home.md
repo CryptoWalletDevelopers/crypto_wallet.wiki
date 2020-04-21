@@ -9,7 +9,7 @@ REST Full приложение для предоставления информ�
 ***
 ## Документация:
 * [Авторизация](https://github.com/CryptoWalletDevelopers/crypto_wallet/wiki/Authorization)
-* Регистрация
+* [Регистрация](https://github.com/CryptoWalletDevelopers/crypto_wallet/wiki/Registration)
 * Работа с кошельком
 * Взаимодействие сервисов
 ***
