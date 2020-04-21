@@ -17,7 +17,6 @@
 * [Авторизация](https://github.com/CryptoWalletDevelopers/crypto_wallet/wiki/Authorization)
 * [Регистрация](https://github.com/CryptoWalletDevelopers/crypto_wallet/wiki/Registration)
 * [Работа с кошельком](https://github.com/CryptoWalletDevelopers/crypto_wallet/wiki/Wallet)
-* Взаимодействие сервисов
 ***
 
  
