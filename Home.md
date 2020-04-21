@@ -3,9 +3,15 @@
 
 ## Используемые технологии:
 * Spring Boot
-* Spring Data
 * Spring Security
-* REST API
+* Spring REST
+* Spring MVC
+* Spring Data JPA
+* Flyway
+* PostgreSQL
+* Log4j2
+* Hibernate
+* jUnit4
 ***
 ## Документация:
 * [Авторизация](https://github.com/CryptoWalletDevelopers/crypto_wallet/wiki/Authorization)
@@ -13,10 +19,5 @@
 * Работа с кошельком
 * Взаимодействие сервисов
 ***
-Участники проекта:
-* Pavel Zakharov
-* Dmitriy Ozhigin
-* Irina Fomicheva
-* Yaroslan Nedodaev
 
  
