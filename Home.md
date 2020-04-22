@@ -2,7 +2,7 @@
 Приложение для предоставления информации о криптовалютах.
 
 ## Используемые технологии:
-* Spring Boot
+* Spring Boot 2
 * Spring Security
 * Spring REST
 * Spring MVC
@@ -12,6 +12,7 @@
 * Log4j2
 * Hibernate
 * jUnit4
+* Lombok
 ***
 ## Документация:
 * [Авторизация](https://github.com/CryptoWalletDevelopers/crypto_wallet/wiki/Authorization)
