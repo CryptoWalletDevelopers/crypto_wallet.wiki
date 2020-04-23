@@ -25,3 +25,4 @@
 | Букова Ирина     | [INFomicheva@yandex.ru](mailto:INFomicheva@yandex.ru)  | [AcidStore](https://github.com/AcidSore) |
 | Ожигин Дмитрий     | [Lesnoytishka@gmail.com](mailto:Lesnoytishka@gmail.com)  | [Lesnoytishka](https://github.com/Lesnoytishka) |
 | Бреев Евгений  | [e.m.breev@gmail.com](mailto:e.m.breev@gmail.com)  | [embreev](https://github.com/embreev) |
+| Недодаев Ярослав  | [nedfam@gmail.com](mailto:nedfam@gmail.com)  | [kiteserfer](https://github.com/kiteserfer) |
