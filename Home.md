@@ -27,3 +27,4 @@
 | Бреев Евгений  | [e.m.breev@gmail.com](mailto:e.m.breev@gmail.com)  | [embreev](https://github.com/embreev) |
 | Рарич Мария | [retfern@mail.ru](mailto:retfern@mail.ru)  | [rarich-maria](https://github.com/rarich-maria) |
 | Недодаев Ярослав  | [nedfam@gmail.com](mailto:nedfam@gmail.com)  | [kiteserfer](https://github.com/kiteserfer) |
+| Старцев Влас   | [ipyo.ipa@gmail.com](mailto:ipyo.ipa@gmail.com)  | [BioStarts](https://github.com/BioStarts) |
